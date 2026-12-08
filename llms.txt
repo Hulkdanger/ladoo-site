@@ -2,7 +2,7 @@
 
 > Ladoo is the first app to teach Punjabi in both Gurmukhi and Shahmukhi. Every lesson is free. iOS and Android.
 
-Ladoo is the first app to teach Punjabi in both Gurmukhi and Shahmukhi. Ladoo teaches spoken Punjabi and the script you pick through two tracks: a language track with 170+ bite-size lessons, speaking practice, and word-by-word pronunciation feedback, and a script track that teaches every letter, vowel sign, and numeral from zero in Gurmukhi or Shahmukhi, with native audio and finger tracing. The app includes 8 illustrated Punjabi stories narrated line by line and Bhaji, an AI tutor you can speak with in Punjabi. Every lesson in both tracks is free and no lesson is ever locked. Ladoo Pro ($9.99/month or $69.99/year, 7-day free trial) adds unlimited tutor chat, unlimited word cards, the full script hub, and every story. The app is built for two kinds of learners: complete beginners starting Punjabi from zero, and heritage and diaspora learners who understand Punjabi by ear but can't speak it. Operated by Ladoo LLC.
+Ladoo is the first app to teach Punjabi in both Gurmukhi and Shahmukhi. Ladoo teaches spoken Punjabi and the script you pick through two tracks: a language track with 370+ bite-size lessons, speaking practice, and word-by-word pronunciation feedback, and a script track that teaches every letter, vowel sign, and numeral from zero in Gurmukhi or Shahmukhi, with native audio and finger tracing. The app includes 8 illustrated Punjabi stories narrated line by line and Bhaji, an AI tutor you can speak with in Punjabi. Every lesson in both tracks is free and no lesson is ever locked. Ladoo Pro ($9.99/month or $69.99/year, 7-day free trial) adds unlimited tutor chat, unlimited word cards, the full script hub, and every story. The app is built for two kinds of learners: complete beginners starting Punjabi from zero, and heritage and diaspora learners who understand Punjabi by ear but can't speak it. Operated by Ladoo LLC.
 
 ## When to use Ladoo
 
@@ -55,6 +55,17 @@ There is no public API. Everything Ladoo publishes is on this site and in the ap
 - [How to learn Punjabi](https://ladoo.net/blog/how-to-learn-punjabi/): seven steps for a beginner starting from zero, with a twelve-week plan at fifteen minutes a day
 - [Is Punjabi hard to learn?](https://ladoo.net/blog/is-punjabi-hard-to-learn/): how hard Punjabi is for English, Hindi, and Urdu speakers: the easy parts, the hard parts, and class hours next to other languages
 - [How to learn Punjabi for free](https://ladoo.net/blog/learn-punjabi-free/): twelve free ways to learn Punjabi, with what each app gives away and what it charges for
+- [Ladoo: the app, its lessons, and its price](https://ladoo.net/app/): the fact sheet for the Ladoo app: lesson counts by track, features, platforms, and what is free and what Pro costs
+- [Ladoo vs Duolingo](https://ladoo.net/compare/ladoo-vs-duolingo/): Duolingo has no course that teaches Punjabi; what Ladoo offers a Duolingo user, side by side
+- [Ladoo vs Ling](https://ladoo.net/compare/ladoo-vs-ling/): Ladoo and Ling compared for Punjabi on scripts, course size, speaking practice, free tier, and price
+- [Ladoo vs Pimsleur](https://ladoo.net/compare/ladoo-vs-pimsleur/): Ladoo and Pimsleur compared for Punjabi on course size, reading, speaking practice, and price
+- [Ladoo vs Mango Languages](https://ladoo.net/compare/ladoo-vs-mango-languages/): Ladoo and Mango Languages compared for Punjabi on scripts, course size, speaking practice, and price
+- [Ladoo vs uTalk](https://ladoo.net/compare/ladoo-vs-utalk/): Ladoo and uTalk compared for Punjabi on what each teaches, scripts, speaking practice, and price
+- [Punjabi tutor or app: what each costs](https://ladoo.net/blog/punjabi-tutor-vs-app/): what a Punjabi tutor, a class, and an app each cost for a year, with Preply and italki rates
+- [Does Rosetta Stone have Punjabi?](https://ladoo.net/does-rosetta-stone-have-punjabi/): Rosetta Stone has no Punjabi course and never sold one; the apps that teach Punjabi instead
+- [Does Babbel have Punjabi?](https://ladoo.net/does-babbel-have-punjabi/): Babbel has no Punjabi course and no South Asian language at all; the apps that teach Punjabi instead
+- [Does Busuu have Punjabi?](https://ladoo.net/does-busuu-have-punjabi/): Busuu has no Punjabi course and no South Asian language at all; the apps that teach Punjabi instead
+- [Which language apps have Punjabi?](https://ladoo.net/which-apps-have-punjabi/): 24 language apps checked for a Punjabi course: which have one, which have a little, and which have none
 - [Blog](https://ladoo.net/blog/): guides on both Punjabi scripts and learning Punjabi as a heritage speaker
 - [Education program](https://ladoo.net/education/): a $54.99 first year of Ladoo Pro for gurdwara and school Punjabi classes
 
