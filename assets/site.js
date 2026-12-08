@@ -441,9 +441,10 @@
     var store = href.indexOf("apps.apple.com") !== -1 ? "app_store"
       : href.indexOf("play.google.com") !== -1 ? "play_store" : null;
     if (!store) return;
+    var tagged = a.closest("[data-placement]");
     var section = a.closest("section, footer, header");
-    var placement = section
-      ? (section.id || (section.className || "").split(" ")[0] || "page")
+    var placement = tagged ? tagged.getAttribute("data-placement")
+      : section ? (section.id || (section.className || "").split(" ")[0] || "page")
       : "page";
     window.posthog.capture("store_link_clicked", {
       store: store,

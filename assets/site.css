@@ -1235,6 +1235,13 @@ a:hover { color: var(--brick-deep); }
 }
 .article-cta p { margin: 0 0 14px; }
 
+/* store buttons under the byline: readers who land on an article rarely reach
+   the ones at the bottom */
+.article-top-ctas { justify-content: flex-start; gap: 10px; margin: -10px 0 26px; }
+@media (max-width: 900px) {
+  .article-top-ctas .btn { width: auto; flex: 1 1 auto; gap: 8px; padding-left: 10px; padding-right: 10px; white-space: nowrap; }
+}
+
 /* letter grid on the alphabet page */
 
 .letter-grid {
@@ -1281,7 +1288,7 @@ a:hover { color: var(--brick-deep); }
 .letter-example .pa { font-family: var(--font-pa); }
 
 @media print {
-  .site-header, .site-footer, .letter-play, .article-cta, .scroll-progress { display: none !important; }
+  .site-header, .site-footer, .letter-play, .article-cta, .article-top-ctas, .scroll-progress { display: none !important; }
   body::after { display: none; }
   .article { padding: 0; }
   .letter-grid { grid-template-columns: repeat(3, 1fr); }
