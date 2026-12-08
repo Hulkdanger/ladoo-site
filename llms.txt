@@ -32,6 +32,8 @@ There is no public API. Everything Ladoo publishes is on this site and in the ap
 - [Pricing](https://ladoo.net/pricing/): what is free (every lesson) and what Ladoo Pro costs
 - [Best apps to learn Punjabi](https://ladoo.net/best-apps-to-learn-punjabi/): Ladoo, Ling, Pimsleur, Mango, PunjabiCharm, and tutors compared
 - [Best apps to learn Shahmukhi Punjabi](https://ladoo.net/best-apps-to-learn-shahmukhi/): the short list of apps that teach Punjabi in Shahmukhi
+- [Best apps to learn Gurmukhi](https://ladoo.net/best-apps-to-learn-gurmukhi/): seven apps that teach the Gurmukhi script, compared on coverage, price, and who each suits
+- [Best Punjabi learning apps for kids](https://ladoo.net/best-punjabi-apps-for-kids/): seven Punjabi apps for children compared by age, with what a child does in each and what is free
 - [How to learn Shahmukhi](https://ladoo.net/blog/how-to-learn-shahmukhi/): the Perso-Arabic script for Punjabi, and how to actually learn it
 - [Gurmukhi alphabet chart](https://ladoo.net/learn/gurmukhi-alphabet/): every letter, vowel sign, and numeral with native audio
 - [Gurmukhi vowels](https://ladoo.net/learn/gurmukhi-vowels/): the 9 laga matra and mukta, with audio
@@ -50,6 +52,9 @@ There is no public API. Everything Ladoo publishes is on this site and in the ap
 - [Punjabi vs Urdu](https://ladoo.net/blog/punjabi-vs-urdu/): two languages that share an alphabet in Shahmukhi; the small words and tones that differ
 - [Paji or bhaji](https://ladoo.net/blog/paji-bhaji-meaning/): paji and bhaji are one word; what to call an older brother or sister, and strangers
 - [Punjabi terms of endearment](https://ladoo.net/blog/punjabi-terms-of-endearment/): jaan, sohneya, heeriye, puttar and what they mean; I love you, I miss you, I like you
+- [How to learn Punjabi](https://ladoo.net/blog/how-to-learn-punjabi/): seven steps for a beginner starting from zero, with a twelve-week plan at fifteen minutes a day
+- [Is Punjabi hard to learn?](https://ladoo.net/blog/is-punjabi-hard-to-learn/): how hard Punjabi is for English, Hindi, and Urdu speakers: the easy parts, the hard parts, and class hours next to other languages
+- [How to learn Punjabi for free](https://ladoo.net/blog/learn-punjabi-free/): twelve free ways to learn Punjabi, with what each app gives away and what it charges for
 - [Blog](https://ladoo.net/blog/): guides on both Punjabi scripts and learning Punjabi as a heritage speaker
 - [Education program](https://ladoo.net/education/): a $54.99 first year of Ladoo Pro for gurdwara and school Punjabi classes
 
