@@ -1,15 +1,5 @@
-/* Home page only. Loaded after site.css. Every rule is either hp- prefixed or
-   scoped under body.home, so no other page changes. */
-
-.home {
-  --forest: #3d4a2e;
-  --on-dark: #ece3cc;
-  --rule-dark: #54463a;
-}
-
-body.home::after { content: none; } /* no paper grain here */
-
-.home .wrap { max-width: 1200px; padding: 0 32px; }
+/* Home page only. Loaded after site.css, which holds the shared header,
+   footer, buttons and colours. */
 
 .home main h1,
 .home main h2 {
@@ -25,16 +15,7 @@ body.home::after { content: none; } /* no paper grain here */
   letter-spacing: -0.015em;
 }
 
-/* ---------- header: one forest bar, joined to the hero ---------- */
-
-.home .site-header { background: var(--forest); }
-.home .site-header.scrolled { border-bottom-color: transparent; box-shadow: 0 8px 30px rgba(20, 12, 6, 0.25); }
-.home .brand { color: var(--cream); }
-.home .brand span { font-weight: 700; }
-.home .site-nav a.nav-link { color: #e2d9c0; }
-.home .site-nav a.nav-link:hover { color: var(--cream); }
-.home .site-nav a.nav-link::after { background: var(--gold); }
-.home .btn.btn-cream { color: var(--ink); }
+/* ---------- hero ---------- */
 
 .btn.hp-btn-line { background: transparent; border-color: var(--cream); color: var(--cream); }
 .btn.hp-btn-line:hover {
@@ -43,8 +24,6 @@ body.home::after { content: none; } /* no paper grain here */
   color: var(--cream);
   box-shadow: none;
 }
-
-/* ---------- hero ---------- */
 
 .hp-hero { background: var(--forest); color: var(--cream); overflow: hidden; }
 .hp-hero-grid { display: flex; flex-wrap: wrap; align-items: stretch; gap: 24px 40px; }
@@ -374,15 +353,6 @@ body.home::after { content: none; } /* no paper grain here */
 .home .starter .starter-msg { margin-top: 10px; font-weight: 700; color: var(--cream); }
 .home .starter .starter-msg.err { color: #ffd9cf; }
 
-/* ---------- footer ---------- */
-
-.home .site-footer { background: var(--ink); border-top: 0; color: #cfc4ab; }
-.home .footer-brand { color: var(--cream); }
-.home .footer-col h3 { font-size: 0.94rem; letter-spacing: 0; text-transform: none; color: var(--cream); }
-.home .footer-col a { color: #cfc4ab; }
-.home .footer-col a:hover { color: var(--cream); }
-.home .footer-legal { border-top-color: var(--rule-dark); }
-
 /* ---------- narrower screens ---------- */
 
 @media (max-width: 900px) {
@@ -393,7 +363,6 @@ body.home::after { content: none; } /* no paper grain here */
 }
 
 @media (max-width: 700px) {
-  .home .wrap { padding: 0 20px; }
   .hp-band { padding: 56px 0; }
   .hp-panel { padding-top: 56px; }
   .hp-hero-copy { gap: 20px; padding: 28px 0 36px; }
