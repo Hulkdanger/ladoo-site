@@ -91,6 +91,12 @@
 
 .hp-stage-mascot { position: absolute; left: 0; bottom: -1%; width: 47%; }
 
+/* the headline always breaks at the same words, so Ladoo's disc never lands on it */
+.hp-nb { white-space: nowrap; }
+
+/* phones only: Ladoo beside the headline, see the 520px block */
+.hp-peek { display: none; }
+
 .hp-tile {
   position: absolute;
   display: flex;
@@ -365,7 +371,36 @@
 @media (max-width: 700px) {
   .hp-band { padding: 56px 0; }
   .hp-panel { padding-top: 56px; }
-  .hp-hero-copy { gap: 20px; padding: 28px 0 36px; }
+  .hp-hero-copy { position: relative; gap: 20px; padding: 28px 0 36px; }
+}
+
+/* Phones. The headline scales with the screen so its four lines always leave
+   the same gap on the right. Ladoo stands in that gap on a disc that runs off
+   the edge, which puts him and both store buttons on the first screen. */
+@media (max-width: 520px) {
+  .home main .hp-hero h1 { position: relative; z-index: 1; font-size: max(2.4rem, 11.8vw); }
+  .hp-peek {
+    display: block;
+    position: absolute;
+    top: calc(28px - 6vw);
+    right: calc(-20px - 9vw);
+    width: 44vw;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--cream);
+  }
+  .hp-peek img { position: absolute; left: 6%; top: 13%; width: 70%; height: auto; }
+  /* he is up beside the headline, so the phone takes the middle of the stage */
+  .hp-stage-mascot { display: none; }
+  .hp-stage-phone { right: 26%; }
+}
+
+@media (max-width: 350px) {
+  /* keeps the App Store label on one line on the smallest iPhones */
+  .hp-ctas .btn { padding-left: 12px; padding-right: 12px; font-size: 0.95rem; }
+}
+
+@media (max-width: 700px) {
   .hp-sub { font-size: 1.12rem; }
   /* every pixel here is one the store buttons need on a small iPhone */
   .hp-ctas .btn { flex: 1 1 100%; }

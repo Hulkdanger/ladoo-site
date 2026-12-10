@@ -89,6 +89,8 @@ a:hover { color: var(--brick-deep); }
   color: var(--cream);
 }
 
+.brand:hover { color: var(--cream); }
+
 .brand img { width: 42px; height: 42px; border-radius: 12px; }
 
 .brand span {
@@ -1106,8 +1108,7 @@ a:hover { color: var(--brick-deep); }
   width: 100%;
   max-width: 460px;
   padding: 26px 22px 22px;
-  border: 2px solid var(--line);
-  border-radius: var(--radius);
+  border-radius: 24px;
   background: var(--cream-raised);
   box-shadow: 0 -10px 44px rgba(20, 12, 6, 0.32);
 }
@@ -1128,9 +1129,13 @@ a:hover { color: var(--brick-deep); }
 .btn.btn-ghost {
   background: transparent;
   border-color: var(--line);
-  color: var(--brick);
+  color: var(--ink);
   cursor: pointer;
 }
+.btn.btn-ghost:hover { background: var(--cream-deep); border-color: var(--line); color: var(--ink); box-shadow: none; }
+/* the one action that gets them out is the filled one */
+.escape-actions .btn[data-copy] { background: var(--forest); border-color: var(--forest); color: var(--cream); }
+.escape-actions .btn[data-copy]:hover { background: var(--sage-deeper); border-color: var(--sage-deeper); color: var(--cream); }
 
 .escape-url {
   display: block;
