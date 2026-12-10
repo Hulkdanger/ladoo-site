@@ -8,7 +8,7 @@
 
   <title>Ladoo: App to Speak Punjabi, Read Gurmukhi &amp; Shahmukhi</title>
   <meta name="description" content="The first app to teach Punjabi in both Gurmukhi and Shahmukhi. For beginners and heritage speakers who understand Punjabi but can't speak it. Every lesson is free.">
-  <meta name="theme-color" content="#f6eedc">
+  <meta name="theme-color" content="#3d4a2e">
   <meta name="apple-itunes-app" content="app-id=6782532457">
 
   <link rel="canonical" href="https://ladoo.net/">
@@ -35,6 +35,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/site.css?v=19">
+  <link rel="stylesheet" href="assets/home.css?v=1">
 
   <script type="application/ld+json">
   {
@@ -194,7 +195,7 @@
   }
   </script>
 </head>
-<body>
+<body class="home">
 
   <header class="site-header">
     <div class="wrap">
@@ -205,63 +206,51 @@
       <nav class="site-nav" aria-label="Main">
         <a class="nav-link" href="#language">Lessons</a>
         <a class="nav-link" href="#gurmukhi">Gurmukhi &amp; Shahmukhi</a>
-        <a class="nav-link" href="#stories">Stories</a>
+        <a class="nav-link" href="#writing">Writing</a>
+        <a class="nav-link" href="#pronunciation">Pronunciation</a>
         <a class="nav-link" href="#try">Try it</a>
-        <a class="nav-link" href="#bhaji">Bhaji</a>
-        <a class="btn btn-small" href="#download">Download</a>
+        <a class="btn btn-small btn-cream" href="#download">Download</a>
       </nav>
     </div>
-    <div class="scroll-progress" aria-hidden="true"><span></span></div>
   </header>
 
   <main id="top">
 
-    <section class="hero">
-      <div aria-hidden="true" class="hero-watermark">ੳ</div>
-      <div class="wrap">
-        <div aria-hidden="true" class="hero-cards">
-          <span class="word-card wc-1"><span class="pa-cycle"><span class="pa" lang="pa">ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ</span><span class="pa pa-arab" lang="pa-Arab" dir="rtl">السلام علیکم</span></span><span class="en">Hello</span></span>
-          <span class="word-card wc-2"><span class="pa-cycle"><span class="pa" lang="pa">ਚਾਹ</span><span class="pa pa-arab" lang="pa-Arab" dir="rtl">چاہ</span></span><span class="en">Chai</span></span>
-          <span class="word-card wc-3"><span class="pa-cycle"><span class="pa" lang="pa">ਪੰਜਾਬੀ</span><span class="pa pa-arab" lang="pa-Arab" dir="rtl">پنجابی</span></span><span class="en">Punjabi</span></span>
-          <span class="word-card wc-4"><span class="pa-cycle"><span class="pa" lang="pa">ਧੰਨਵਾਦ</span><span class="pa pa-arab" lang="pa-Arab" dir="rtl">شکریہ</span></span><span class="en">Thank you</span></span>
-          <span class="word-card wc-5"><span class="pa-cycle"><span class="pa" lang="pa">ਕਹਾਣੀ</span><span class="pa pa-arab" lang="pa-Arab" dir="rtl">کہانی</span></span><span class="en">Story</span></span>
-          <span class="word-card wc-6"><span class="pa-cycle"><span class="pa" lang="pa">ਪਿਆਰ</span><span class="pa pa-arab" lang="pa-Arab" dir="rtl">پیار</span></span><span class="en">Love</span></span>
-        </div>
-        <div class="hero-copy reveal-stagger in">
-          <h1>Speak the Punjabi you <span class="u-brick">grew up hearing</span>.</h1>
-          <p class="hero-sub">The first app to teach Punjabi in both Gurmukhi and Shahmukhi, built for the diaspora.</p>
-          <p class="hero-sub hero-sub-more">For complete beginners starting from zero, and for everyone who understands Punjabi but can't speak it.</p>
-          <ul class="hero-list" aria-label="What is inside Ladoo">
-            <li>Bite-size lessons</li>
-            <li>A full script track</li>
-            <li>Illustrated stories</li>
-            <li>A tutor that listens while you talk</li>
-          </ul>
-          <div class="hero-ctas">
-            <a class="btn" href="https://apps.apple.com/us/app/ladoo-learn-punjabi/id6782532457" rel="noopener noreferrer">
+    <section class="hp-hero" data-placement="hero">
+      <div class="wrap hp-hero-grid">
+        <div class="hp-hero-copy">
+          <h1>Speak the Punjabi you grew up hearing.</h1>
+          <p class="hp-sub">The first app to teach Punjabi in both Gurmukhi and Shahmukhi, built for the diaspora.</p>
+          <div class="hp-ctas">
+            <a class="btn btn-cream" href="https://apps.apple.com/us/app/ladoo-learn-punjabi/id6782532457" rel="noopener noreferrer">
               <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
               Download on the App Store
             </a>
-            <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.punjabify.punjabify&amp;hl=en_US" rel="noopener noreferrer">
+            <a class="btn hp-btn-line" href="https://play.google.com/store/apps/details?id=com.punjabify.punjabify&amp;hl=en_US" rel="noopener noreferrer">
               <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
               Get it on Google Play
             </a>
           </div>
-          <p class="hero-note">Free to start. No ads. Join 10,000+ users already on the app.</p>
+          <p class="hp-note">Free to start. No ads. Join 10,000+ users already on the app.</p>
+        </div>
+        <div class="hp-stage">
+          <div class="hp-stage-disc" aria-hidden="true"></div>
+          <div class="hp-phone hp-stage-phone"><img src="assets/home_home.webp?v=1" alt="The Learn tab with the lesson path and the Ladoo mascot" width="600" height="1304" decoding="async"></div>
+          <div class="hp-tile hp-tile-hello" aria-hidden="true"><span class="pa" lang="pa">ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ</span><span class="pa-arab" lang="pa-Arab" dir="rtl">السلام علیکم</span><span class="en">Hello</span></div>
+          <div class="hp-tile hp-tile-chai" aria-hidden="true"><span class="pa" lang="pa">ਚਾਹ</span><span class="pa-arab" lang="pa-Arab" dir="rtl">چاہ</span><span class="en">Chai</span></div>
+          <img class="hp-stage-mascot" src="assets/mascot_wave.webp?v=1" alt="Ladoo, the app's mascot, waving" width="600" height="635" decoding="async">
         </div>
       </div>
-
     </section>
 
-    <section class="demo" id="try">
-      <div class="wrap demo-grid">
-        <div class="demo-copy reveal in">
-          <p class="eyebrow">No download needed</p>
-          <h2 class="section-title">Try lesson one, <span class="u-brick">right here</span></h2>
-          <p class="lede">Five quick questions from the real first lesson. A few words first, then your first full sentence.</p>
-          <p class="demo-hint">About a minute.</p>
+    <section class="hp-band hp-try" id="try">
+      <div class="wrap hp-split">
+        <div class="hp-text">
+          <h2>Try lesson one, right here</h2>
+          <p class="hp-lede">Five quick questions from the real first lesson. A few words first, then your first full sentence.</p>
+          <p class="hp-strong">No download needed. About a minute.</p>
         </div>
-        <div class="reveal in demo-card-holder">
+        <div class="hp-try-card">
           <div class="lesson-card" id="lesson-demo">
             <div class="demo-bar" aria-hidden="true"><span></span></div>
             <div id="demo-mount" aria-live="polite"></div>
@@ -271,255 +260,239 @@
       </div>
     </section>
 
-    <section class="stats" aria-label="Ladoo at a glance">
-      <div class="wrap reveal-stagger">
-        <div class="stat"><strong>370+</strong><span>bite-size lessons across two tracks</span></div>
-        <div class="stat"><strong>2</strong><span>scripts, Gurmukhi and Shahmukhi, taught from zero</span></div>
-        <div class="stat"><strong>8</strong><span>illustrated stories with narration</span></div>
-        <div class="stat"><strong>1</strong><span>patient speaking tutor, always ready</span></div>
-        <dl class="glance reveal">
-          <div><dt>Who it is for</dt><dd>Ladoo is built for two kinds of learners: complete beginners starting Punjabi from zero, and heritage speakers who understand Punjabi but can't speak it.</dd></div>
-          <div><dt>The scripts</dt><dd>Ladoo teaches Gurmukhi and Shahmukhi, every letter, vowel sign, and numeral, with native-quality audio.</dd></div>
-          <div><dt>What is inside</dt><dd>The app includes 370+ bite-size Punjabi lessons, 8 illustrated stories with line-by-line narration, and Bhaji, an AI speaking tutor.</dd></div>
-          <div><dt>Free and Pro</dt><dd>Every lesson in both tracks is free; Ladoo Pro adds the full script hub, unlimited word cards, unlimited tutor chat, and every story.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <div class="features wrap">
-
-      <section class="feature" id="language">
-        <div class="feature-copy reveal">
-          <p class="eyebrow">The Language track</p>
-          <h2>Punjabi lessons, from words to <span class="u-brick">sentences</span></h2>
-          <p class="lede">Start with greetings and build toward real conversation, one short lesson at a time.</p>
-          <ul>
+    <section class="hp-panel hp-raised" id="language">
+      <div class="wrap hp-row">
+        <div class="hp-text">
+          <h2>Punjabi lessons, from words to sentences</h2>
+          <p class="hp-lede">Start with greetings and build toward real conversation, one short lesson at a time.</p>
+          <ul class="hp-list">
             <li><strong>Bite-size lessons</strong> that fit into a commute or a chai break.</li>
             <li><strong>A word bank</strong> that grows with every lesson you finish.</li>
             <li><strong>Streaks and gems</strong> that keep you coming back without pressure.</li>
           </ul>
         </div>
-        <div class="feature-media reveal">
-          <img class="shot" src="assets/screen_01_learn.webp?v=1" alt="The Language track home screen with Unit 1 Foundations and the lesson path" width="1000" height="1600" loading="lazy" decoding="async">
-        </div>
-      </section>
+        <div class="hp-phone hp-cut"><img src="assets/home_builder.webp?v=1" alt="A sentence-building exercise in Shahmukhi" width="600" height="1304" loading="lazy" decoding="async"></div>
+      </div>
+    </section>
 
-      <section class="feature" id="gurmukhi">
-        <div class="feature-copy reveal">
-          <p class="eyebrow">The scripts</p>
-          <h2>Gurmukhi or Shahmukhi, from zero to <span class="u-brick">reading</span></h2>
-          <p class="lede">Pick your script, then a dedicated track takes you letter by letter. Master every letter and vowel, then trace them with your finger until they feel like home.</p>
-          <ul>
-            <li><strong>Every letter and vowel</strong>, taught in a careful order.</li>
-            <li><strong>Finger tracing</strong> so your hand learns the shapes too.</li>
-            <li><strong>No prior reading ability</strong> assumed, ever.</li>
-          </ul>
-          <p><a href="/learn/gurmukhi-alphabet/">See the full Gurmukhi alphabet chart with audio</a> &middot; <a href="/blog/how-to-learn-shahmukhi/">How to learn Shahmukhi</a></p>
+    <section class="hp-panel hp-gold" id="gurmukhi">
+      <div class="wrap">
+        <div class="hp-center">
+          <h2>Gurmukhi or Shahmukhi, from zero to reading</h2>
+          <p class="hp-lede">Pick your script, then a dedicated track takes you letter by letter. Master every letter and vowel, then trace them with your finger until they feel like home.</p>
         </div>
-        <div class="feature-media feature-media-pair reveal">
-          <img class="shot" src="assets/screen_02_gurmukhi.webp?v=1" alt="The script track in Gurmukhi, showing the alphabet unit and the first letter lessons" width="1000" height="1600" loading="lazy" decoding="async">
-          <img class="shot" src="assets/screen_06_shahmukhi.webp?v=1" alt="The same script track in Shahmukhi, showing the first module, Alif and the vowels, in Nastaliq" width="1000" height="1600" loading="lazy" decoding="async">
+        <div class="hp-scripts">
+          <div class="hp-phone hp-cut"><img src="assets/home_gurmukhi.webp?v=1" alt="The script track in Gurmukhi" width="600" height="1304" loading="lazy" decoding="async"></div>
+          <div class="hp-scripts-text">
+            <ul class="hp-list">
+              <li><strong>Every letter and vowel</strong>, taught in a careful order.</li>
+              <li><strong>Finger tracing</strong> so your hand learns the shapes too.</li>
+              <li><strong>No prior reading ability</strong> assumed, ever.</li>
+            </ul>
+            <p><a href="/learn/gurmukhi-alphabet/">See the full Gurmukhi alphabet chart with audio</a> &middot; <a href="/blog/how-to-learn-shahmukhi/">How to learn Shahmukhi</a></p>
+          </div>
+          <div class="hp-phone hp-cut"><img src="assets/home_shahmukhi.webp?v=1" alt="The same script track in Shahmukhi, in Nastaliq" width="600" height="1304" loading="lazy" decoding="async"></div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="feature" id="speaking">
-        <div class="feature-copy reveal">
-          <p class="eyebrow">Speaking practice</p>
-          <h2>Speaking practice: hear it, then <span class="u-brick">say it</span></h2>
-          <p class="lede">Every lesson makes you speak out loud. Ladoo listens and checks your pronunciation word by word, so you build a voice, not just a vocabulary.</p>
-          <ul>
+    <div class="hp-halves">
+      <section class="hp-panel hp-half hp-brick" id="speaking">
+        <div class="hp-text">
+          <h2>Speaking practice: hear it, then say it</h2>
+          <p class="hp-lede">Every lesson makes you speak out loud. Ladoo listens and checks your pronunciation word by word, so you build a voice, not just a vocabulary.</p>
+          <ul class="hp-list">
             <li><strong>Native-quality audio</strong> for every word and sentence.</li>
             <li><strong>Word-by-word feedback</strong> on what you said.</li>
             <li><strong>A gentle pace</strong> that never punishes a wobbly first try.</li>
           </ul>
         </div>
-        <div class="feature-media reveal">
-          <img class="shot" src="assets/screen_03_speak.webp?v=1" alt="A speaking exercise asking you to say a word out loud, with buttons to hear it and record yourself" width="1000" height="1600" loading="lazy" decoding="async">
-        </div>
+        <div class="hp-phone hp-cut"><img src="assets/home_speak.webp?v=1" alt="A speaking exercise that listens while you say a word" width="600" height="1304" loading="lazy" decoding="async"></div>
       </section>
 
-      <section class="feature" id="stories">
-        <div class="feature-copy reveal">
-          <p class="eyebrow">Read in context</p>
-          <h2>Punjabi short stories, real <span class="u-brick">context</span></h2>
-          <p class="lede">Mornings in the village, kite festivals, langar at the gurdwara. Read Punjabi the way it is actually used, with narration and translations a tap away.</p>
-          <ul>
-            <li><strong>Beginner to intermediate</strong> reads, three to five minutes each.</li>
-            <li><strong>Full narration</strong> recorded line by line.</li>
-            <li><strong>Culture built in</strong>, not bolted on.</li>
+      <section class="hp-panel hp-half hp-deep" id="writing">
+        <div class="hp-text">
+          <h2>Punjabi writing practice: trace it, then write it from memory</h2>
+          <p class="hp-lede">The Writing Studio has two modes. In Trace you follow a guide with your finger. In From memory the guide is gone, and Ladoo checks what you wrote.</p>
+          <ul class="hp-list">
+            <li><strong>Letters and whole words</strong>, such as <span lang="pa">ਮੰਜਾ</span> (manjā, a cot).</li>
+            <li><strong>Gurmukhi or Shahmukhi</strong>, in the script you chose.</li>
+            <li><strong>Undo and clear</strong> for when a stroke goes wrong.</li>
           </ul>
         </div>
-        <div class="feature-media reveal">
-          <img class="shot" src="assets/screen_04_stories.webp?v=1" alt="The Stories library with illustrated short stories at beginner and intermediate levels" width="1000" height="1600" loading="lazy" decoding="async">
-        </div>
+        <div class="hp-phone hp-cut"><img src="assets/home_writing.webp?v=1" alt="The Writing Studio in From memory mode, with the word manjā written by hand" width="600" height="1304" loading="lazy" decoding="async"></div>
       </section>
-
-      <section class="feature" id="bhaji">
-        <div class="feature-copy reveal">
-          <p class="eyebrow">Talk it out</p>
-          <h2>Bhaji, your AI Punjabi speaking <span class="u-brick">tutor</span></h2>
-          <p class="lede">Bhaji chats with you in Punjabi, drills your current lessons, and remembers your past mistakes. Type or speak, and ask for a translation whenever you need one.</p>
-          <ul>
-            <li><strong>Real conversation practice</strong> about everyday scenarios.</li>
-            <li><strong>Drills built from your mistakes</strong>, not a generic script.</li>
-            <li><strong>Voice or text</strong>, whichever feels comfortable today.</li>
-          </ul>
-        </div>
-        <div class="feature-media reveal">
-          <img class="shot" src="assets/screen_05_bhaji.webp?v=1" alt="A chat with Bhaji, the speaking companion, showing a Punjabi message with transliteration and translation" width="1000" height="1600" loading="lazy" decoding="async">
-        </div>
-      </section>
-
     </div>
 
-    <section class="way">
-      <div class="wrap way-grid">
-        <div class="way-art reveal" aria-hidden="true">
-          <svg viewBox="0 0 400 400" role="presentation">
-            <path class="p1" pathLength="1" d="M 330 200 C 330 285 265 340 190 336 C 122 332 72 278 76 212 C 80 152 130 110 186 116 C 236 122 272 164 266 212 C 260 252 224 278 186 272 C 154 266 134 238 140 210 C 145 186 166 172 188 178"/>
-            <path class="p2" pathLength="1" d="M 200 30 C 302 58 356 158 328 250 C 310 309 258 348 196 356"/>
-            <path class="p3" pathLength="1" d="M 66 156 C 46 190 40 234 52 274 C 64 314 92 346 128 364"/>
-            <circle class="pdot" cx="196" cy="196" r="7"/>
-          </svg>
-        </div>
-        <div class="way-copy">
-          <p class="eyebrow reveal">The Ladoo way</p>
-          <h2 class="section-title reveal">Small lessons, <span class="u-brick">deep roots</span></h2>
-          <ol class="way-list reveal-stagger">
-            <li>
-              <span class="way-num">01</span>
-              <div><strong>Made for the diaspora.</strong> Transliteration under every word, explanations in English, and no assumptions about what you already know.</div>
-            </li>
-            <li>
-              <span class="way-num">02</span>
-              <div><strong>Culture woven in.</strong> You learn through village mornings, kite festivals, and ordering chaa at a dhaba, not sterile textbook lines.</div>
-            </li>
-            <li>
-              <span class="way-num">03</span>
-              <div><strong>Five minutes that stick.</strong> Short lessons, streaks, and gems make showing up easy, and showing up is the whole game.</div>
-            </li>
-          </ol>
+    <section class="hp-panel hp-sage" id="pronunciation">
+      <div class="wrap hp-row hp-row-flip">
+        <div class="hp-phone hp-cut"><img src="assets/home_pron.webp?v=1" alt="A curled-tongue sound pair, with a mouth diagram showing where the tongue goes" width="600" height="1304" loading="lazy" decoding="async"></div>
+        <div class="hp-text">
+          <h2>Punjabi pronunciation and tones, one sound at a time</h2>
+          <p class="hp-lede">Some Punjabi sounds have no English match: the curled-tongue consonants, and the tones. Ladoo puts two words side by side that differ by one sound, like <span lang="pa">ਸਾਦਾ</span> (plain) and <span lang="pa">ਸਾਡਾ</span> (our), has you say each one, and checks which one it heard.</p>
+          <ul class="hp-list">
+            <li><strong>Forty word pairs</strong> across seven kinds of sound, from curled-tongue consonants to the low and high tones.</li>
+            <li><strong>A mouth diagram</strong> on the curled-tongue pairs that shows where your tongue goes.</li>
+            <li><strong>Your pitch drawn as a line</strong> on the tone pairs, so you can see your voice drop on <span lang="pa">ਘਰ</span> (ghar, house).</li>
+            <li><strong>Your own recording</strong>, played back after each try.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="pull">
-      <div class="wrap reveal">
-        <blockquote>
-          Built for everyone who grew up hearing Punjabi and never got the chance to learn it.
-          <span class="pa-line" lang="pa">ਆਪਣੀ ਬੋਲੀ, ਆਪਣੇ ਲੋਕ</span>
-        </blockquote>
-      </div>
-    </section>
-
-    <section class="reviews" aria-label="App Store reviews">
+    <!-- #stories and #bhaji are linked from every article's header; both land here. -->
+    <section class="hp-band hp-glance" id="stories" aria-label="Ladoo at a glance">
       <div class="wrap">
-        <p class="eyebrow reveal">From the App Store</p>
-        <h2 class="section-title reveal">Rated <span class="u-brick">4.9 out of 5</span></h2>
-        <p class="lede reveal">Ladoo holds a 4.9 rating on the Apple App Store. Here is what learners say.</p>
-        <div class="reviews-grid reveal-stagger">
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <div class="hp-text">
+          <h2>Ladoo at a glance</h2>
+          <p class="hp-lede">For complete beginners starting from zero, and for everyone who understands Punjabi but can't speak it.</p>
+          <ul class="hp-inside" aria-label="What is inside Ladoo">
+            <li>Bite-size lessons</li>
+            <li>A full script track</li>
+            <li>Illustrated stories</li>
+            <li>A tutor that listens while you talk</li>
+          </ul>
+        </div>
+        <dl class="hp-facts">
+          <div><dt>Who it is for</dt><dd>Ladoo is built for two kinds of learners: complete beginners starting Punjabi from zero, and heritage speakers who understand Punjabi but can't speak it.</dd></div>
+          <div><dt>The scripts</dt><dd>Ladoo teaches Gurmukhi and Shahmukhi, every letter, vowel sign, and numeral, with native-quality audio.</dd></div>
+          <div id="bhaji"><dt>What is inside</dt><dd>The app includes 370+ bite-size Punjabi lessons, 8 illustrated stories with line-by-line narration, and Bhaji, an AI speaking tutor.</dd></div>
+          <div><dt>Free and Pro</dt><dd>Every lesson in both tracks is free; Ladoo Pro adds the full script hub, unlimited word cards, unlimited tutor chat, and every story.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="hp-panel hp-ink hp-way">
+      <div class="wrap">
+        <div class="hp-quote">
+          <div class="hp-disc"><img src="assets/mascot_jump.webp?v=1" alt="Ladoo jumping with both arms up" width="480" height="577" loading="lazy" decoding="async"></div>
+          <blockquote>
+            Built for everyone who grew up hearing Punjabi and never got the chance to learn it.
+            <span class="pa-line" lang="pa">ਆਪਣੀ ਬੋਲੀ, ਆਪਣੇ ਲੋਕ</span>
+          </blockquote>
+        </div>
+        <div class="hp-way-list">
+          <h2>Small lessons, deep roots</h2>
+          <div class="hp-cols">
+            <p><strong>Made for the diaspora.</strong> Transliteration under every word, explanations in English, and no assumptions about what you already know.</p>
+            <p><strong>Culture woven in.</strong> You learn through village mornings, kite festivals, and ordering chaa at a dhaba, not sterile textbook lines.</p>
+            <p><strong>Five minutes that stick.</strong> Short lessons, streaks, and gems make showing up easy, and showing up is the whole game.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hp-band hp-reviews" aria-label="App Store reviews">
+      <div class="wrap">
+        <div class="hp-text">
+          <h2>Rated 4.9 out of 5</h2>
+          <p class="hp-lede">Ladoo holds a 4.9 rating on the Apple App Store. Here is what learners say.</p>
+        </div>
+        <div class="hp-review-grid">
+          <figure class="hp-review">
+            <div class="hp-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></div>
             <blockquote>Easy to navigate and helpful, even without paying. The free tier is amazing, I haven't felt like it's limited at all.</blockquote>
-            <cite>App Store review</cite>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption>App Store review</figcaption>
+          </figure>
+          <figure class="hp-review">
+            <div class="hp-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></div>
             <blockquote>It teaches you the letters, the pronunciations, and words. I genuinely recommend this app if you want to learn or improve your Punjabi.</blockquote>
-            <cite>App Store review</cite>
-          </div>
+            <figcaption>App Store review</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="faq" id="faq" aria-label="Frequently asked questions">
-      <div class="wrap">
-        <p class="eyebrow reveal">Straight answers</p>
-        <h2 class="section-title reveal">Questions about learning <span class="u-brick-plain">Punjabi</span></h2>
-        <div class="faq-list reveal-stagger">
-          <div class="faq-item">
-            <h3>Is Punjabi hard to learn?</h3>
+    <section class="hp-band hp-raised hp-faq" id="faq" aria-label="Frequently asked questions">
+      <div class="wrap hp-faq-grid">
+        <h2>Questions about learning Punjabi</h2>
+        <div class="hp-faq-list">
+          <details open>
+            <summary><h3>Is Punjabi hard to learn?</h3></summary>
             <p>Punjabi is easier than its reputation. Gurmukhi is a phonetic script where each letter maps to one sound, so most learners can read simple words after two to three weeks of short daily practice. The genuinely hard parts are the tones, since Punjabi is one of the few tonal Indo-Aryan languages, and the retroflex consonants, and both need audio and speaking practice rather than memorization. If you grew up hearing Punjabi at home, you are closer than you think: your ear already knows the sounds, and the work is getting the words out of your mouth.</p>
-          </div>
-          <div class="faq-item">
-            <h3>How long does it take to learn Punjabi?</h3>
+          </details>
+          <details open>
+            <summary><h3>How long does it take to learn Punjabi?</h3></summary>
             <p>With 10 to 15 minutes a day, most beginners can read basic Gurmukhi in two to three weeks, Shahmukhi in a few more, and hold simple conversations after two to three months. Heritage speakers who already understand Punjabi tend to speak much sooner, because they are converting vocabulary they already know by ear. Comfortable conversation across everyday topics takes most learners six months to a year of steady practice.</p>
-          </div>
-          <div class="faq-item">
-            <h3>What is the best app to learn Punjabi?</h3>
+          </details>
+          <details open>
+            <summary><h3>What is the best app to learn Punjabi?</h3></summary>
             <p>Ladoo, for most learners. It is the first app to teach Punjabi in both Gurmukhi and Shahmukhi: every lesson is free, the script track goes from zero to reading in either one, and Bhaji, the AI tutor, holds real spoken conversations with you. Ling covers Punjabi as one of 60+ languages, Pimsleur is audio only, and Mango is built around phrase drills. Duolingo does not offer Punjabi at all. The full comparison is in our <a href="https://ladoo.net/best-apps-to-learn-punjabi/">guide to the best apps to learn Punjabi</a>.</p>
-          </div>
-          <div class="faq-item">
-            <h3>What is the difference between Punjabi and Hindi?</h3>
+          </details>
+          <details open>
+            <summary><h3>What is the difference between Punjabi and Hindi?</h3></summary>
             <p>They are separate languages with different scripts. Punjabi is written in two scripts, Gurmukhi and Shahmukhi, while Hindi uses Devanagari, and the scripts are not mutually readable. Spoken Punjabi and Hindi share a lot of everyday vocabulary, so speakers of one often follow parts of the other, but Punjabi has its own grammar and tones that Hindi does not. Learning one does not give you the other.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Is Ladoo free?</h3>
+          </details>
+          <details>
+            <summary><h3>Is Ladoo free?</h3></summary>
             <p>Ladoo is free to download, and all 370+ lessons are free, in Gurmukhi or Shahmukhi. Ladoo Pro adds the full script hub with writing practice, unlimited word cards, unlimited chat with Bhaji, and every story. It starts with a free trial.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Which scripts does Ladoo teach?</h3>
+          </details>
+          <details>
+            <summary><h3>Which scripts does Ladoo teach?</h3></summary>
             <p>Both. A dedicated track teaches Gurmukhi from zero: all 35 letters plus the nukta letters, vowel signs, and numerals. Switch the app to Shahmukhi and the same track teaches every letter and vowel mark in Nastaliq. Both have audio for every letter, finger tracing, and flashcards. You can preview Gurmukhi on our <a href="/learn/gurmukhi-alphabet/">Gurmukhi alphabet chart</a>.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Is Ladoo good for heritage speakers who understand Punjabi but can't speak it?</h3>
+          </details>
+          <details>
+            <summary><h3>Is Ladoo good for heritage speakers who understand Punjabi but can't speak it?</h3></summary>
             <p>That is exactly who Ladoo is built for. Lessons assume you may know words by ear but have never read or spoken them: transliteration sits under every word, explanations are in English, and every lesson has you speak out loud with word-by-word feedback.</p>
-          </div>
-          <div class="faq-item">
-            <h3>How is Ladoo different from Ling or Duolingo?</h3>
+          </details>
+          <details>
+            <summary><h3>How is Ladoo different from Ling or Duolingo?</h3></summary>
             <p><a href="/is-punjabi-on-duolingo/">Duolingo does not offer Punjabi at all</a>. Ling stretches one shared template across 60+ languages, so Punjabi gets whatever the template allows. Ladoo teaches nothing but Punjabi: script tracks for Gurmukhi and Shahmukhi, built for each script rather than adapted to it, stories written and narrated in Punjabi, native-quality audio on every word, and an AI tutor you actually speak with. If Punjabi is the language you want, and especially if you grew up hearing it at home, Ladoo is the one built for you.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Can I really learn to speak, or just tap the right answer?</h3>
+          </details>
+          <details>
+            <summary><h3>Can I really learn to speak, or just tap the right answer?</h3></summary>
             <p>Speaking is the point. Lessons ask you to say the line out loud and give you word-by-word feedback on what landed and what did not, and Bhaji, the AI tutor, holds real back-and-forth conversations at your level, remembers what trips you up, and drills it. Most apps stop at recognition. Ladoo is built to get the words out of your mouth.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Who is Ladoo for?</h3>
+          </details>
+          <details>
+            <summary><h3>Who is Ladoo for?</h3></summary>
             <p>Teens and adults learning Punjabi for the people in their life: heritage and diaspora learners reconnecting with family, partners marrying into a Punjabi family, and complete beginners who have never seen either script. Lessons are short and gentle with no fail states or streak-shaming, so families often work through them together and the letter tracing lands well with younger learners too.</p>
-          </div>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="download" id="download">
+    <section class="hp-panel hp-forest hp-download" id="download">
       <div class="wrap">
-        <div class="download-panel reveal">
-          <div aria-hidden="true" class="pa-mark">ਲ</div>
-          <h2>Start with one sweet lesson a day</h2>
-          <p>Ladoo is free to start on iPhone and Android. Your first lessons, stories, and speaking practice are waiting.</p>
-          <div class="download-ctas">
-            <a class="btn btn-cream" href="https://apps.apple.com/us/app/ladoo-learn-punjabi/id6782532457" rel="noopener noreferrer">
-              <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-              Download on the App Store
-            </a>
-            <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.punjabify.punjabify&amp;hl=en_US" rel="noopener noreferrer">
-              <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
-              Get it on Google Play
-            </a>
+        <div class="hp-dl-row">
+          <div class="hp-text">
+            <h2>Start with one sweet lesson a day</h2>
+            <p class="hp-lede">Ladoo is free to start on iPhone and Android. Your first lessons, stories, and speaking practice are waiting.</p>
+            <div class="hp-ctas">
+              <a class="btn btn-cream" href="https://apps.apple.com/us/app/ladoo-learn-punjabi/id6782532457" rel="noopener noreferrer">
+                <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                Download on the App Store
+              </a>
+              <a class="btn hp-btn-line" href="https://play.google.com/store/apps/details?id=com.punjabify.punjabify&amp;hl=en_US" rel="noopener noreferrer">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
+                Get it on Google Play
+              </a>
+            </div>
           </div>
+          <div class="hp-disc hp-disc-lg"><img src="assets/mascot_wave.webp?v=1" alt="" width="600" height="635" loading="lazy" decoding="async"></div>
         </div>
+
+        <section class="starter" id="starter" aria-label="Free Punjabi starter by email">
+          <div class="starter-inner">
+            <h2>Not ready to install? Start with five phrases.</h2>
+            <p>Get a free Punjabi starter by email: five phrases to say out loud
+            today, with Gurmukhi and pronunciation. One email, no list, no spam.</p>
+          </div>
+          <div class="hp-starter-form">
+            <form id="starter-form" novalidate>
+              <input type="email" name="email" id="starter-email" placeholder="you@example.com" autocomplete="email" aria-label="Email address" required>
+              <!-- honeypot: humans never see it, bots fill it -->
+              <input type="text" name="website" id="starter-website" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <button class="btn" type="submit">Send my starter</button>
+            </form>
+            <p class="starter-msg" id="starter-msg" role="status"></p>
+          </div>
+        </section>
       </div>
     </section>
 
   </main>
 
-    <section class="starter" id="starter" aria-label="Free Punjabi starter by email">
-      <div class="starter-inner">
-        <h2>Not ready to install? Start with five phrases.</h2>
-        <p>Get a free Punjabi starter by email &mdash; five phrases to say out loud
-        today, with Gurmukhi and pronunciation. One email, no list, no spam.</p>
-        <form id="starter-form" novalidate>
-          <input type="email" name="email" id="starter-email" placeholder="you@example.com" autocomplete="email" required>
-          <!-- honeypot: humans never see it, bots fill it -->
-          <input type="text" name="website" id="starter-website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn" type="submit">Send my starter</button>
-        </form>
-        <p class="starter-msg" id="starter-msg" role="status"></p>
-      </div>
-    </section>
-
   <footer class="site-footer">
-    <div aria-hidden="true" class="footer-mark" lang="pa">ਲੱਡੂ</div>
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
@@ -532,7 +505,7 @@
             <ul>
               <li><a href="#language">Lessons</a></li>
               <li><a href="#gurmukhi">Gurmukhi &amp; Shahmukhi</a></li>
-              <li><a href="#stories">Stories</a></li>
+              <li><a href="#pronunciation">Pronunciation</a></li>
               <li><a href="https://apps.apple.com/us/app/ladoo-learn-punjabi/id6782532457" rel="noopener noreferrer">App Store</a></li>
               <li><a href="https://play.google.com/store/apps/details?id=com.punjabify.punjabify&amp;hl=en_US" rel="noopener noreferrer">Google Play</a></li>
               <li><a href="/pricing/">Pricing</a></li>
@@ -542,7 +515,7 @@
           <div class="footer-col">
             <h3>More</h3>
             <ul>
-              <li><a class="btn btn-small" href="/blog/">Read the blog</a></li>
+              <li><a href="/blog/">Read the blog</a></li>
               <li><a href="/best-apps-to-learn-punjabi/">Best Punjabi apps</a></li>
               <li><a href="/press/">Press kit</a></li>
             </ul>

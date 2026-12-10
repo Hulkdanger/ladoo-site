@@ -53,7 +53,7 @@ export function prefersMarkdown(accept) {
 // --- HTML to Markdown -------------------------------------------------------
 
 const ENT = {
-  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', middot: '·',
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', middot: '·', pound: '£',
   rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“',
   ndash: '–', mdash: '—', hellip: '…', copy: '©',
   times: '×', rarr: '→', larr: '←', bull: '•',
@@ -108,7 +108,8 @@ function render(tag, inner, attrs, base) {
     case 'em': case 'i': { const t = collapse(inner).trim(); return t ? `_${t}_` : ''; }
     case 'code': { const t = inner.trim(); return t ? `\`${t}\`` : ''; }
     case 'blockquote': return block(inner.trim().split('\n').map((l) => `> ${l}`).join('\n'));
-    case 'summary': return `\n**${collapse(inner).trim()}**\n\n`;
+    // a heading inside <summary> (the home page FAQ) stays a heading
+    case 'summary': { const t = collapse(inner).trim(); return /^#+ /.test(t) ? `\n\n${t}\n\n` : `\n**${t}**\n\n`; }
     case 'dt': return `\n**${collapse(inner).trim()}**\n`;
     case 'dd': return `${inner.trim()}\n\n`;
     case 'li': {
