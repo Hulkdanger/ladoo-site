@@ -32,7 +32,7 @@ There is no public API. Everything Ladoo publishes is on this site and in the ap
 - [Pricing](https://ladoo.net/pricing/): what is free (every lesson) and what Ladoo Pro costs
 - [Best apps to learn Punjabi](https://ladoo.net/best-apps-to-learn-punjabi/): Ladoo, Ling, Pimsleur, Mango, PunjabiCharm, and tutors compared
 - [Best apps to learn Shahmukhi Punjabi](https://ladoo.net/best-apps-to-learn-shahmukhi/): the short list of apps that teach Punjabi in Shahmukhi
-- [Best apps to learn Gurmukhi](https://ladoo.net/best-apps-to-learn-gurmukhi/): seven apps that teach the Gurmukhi script, compared on coverage, price, and who each suits
+- [Best apps to learn Gurmukhi](https://ladoo.net/best-apps-to-learn-gurmukhi/): six apps that teach the Gurmukhi script, compared on coverage, price, and who each suits
 - [Best Punjabi learning apps for kids](https://ladoo.net/best-punjabi-apps-for-kids/): seven Punjabi apps for children compared by age, with what a child does in each and what is free
 - [How to learn Shahmukhi](https://ladoo.net/blog/how-to-learn-shahmukhi/): the Perso-Arabic script for Punjabi, and how to actually learn it
 - [Gurmukhi alphabet chart](https://ladoo.net/learn/gurmukhi-alphabet/): every letter, vowel sign, and numeral with native audio
@@ -66,6 +66,8 @@ There is no public API. Everything Ladoo publishes is on this site and in the ap
 - [Does Babbel have Punjabi?](https://ladoo.net/does-babbel-have-punjabi/): Babbel has no Punjabi course and no South Asian language at all; the apps that teach Punjabi instead
 - [Does Busuu have Punjabi?](https://ladoo.net/does-busuu-have-punjabi/): Busuu has no Punjabi course and no South Asian language at all; the apps that teach Punjabi instead
 - [Which language apps have Punjabi?](https://ladoo.net/which-apps-have-punjabi/): 24 language apps checked for a Punjabi course: which have one, which have a little, and which have none
+- [Shahmukhi alphabet chart](https://ladoo.net/learn/shahmukhi-alphabet/): all 39 letters of the Shahmukhi alphabet with audio, sounds, example words, joined shapes, and vowel marks
+- [Best apps to practice speaking Punjabi](https://ladoo.net/best-apps-to-speak-punjabi/): six apps for practicing spoken Punjabi compared on speaking exercises, pronunciation feedback, live conversation, and price
 - [Blog](https://ladoo.net/blog/): guides on both Punjabi scripts and learning Punjabi as a heritage speaker
 - [Education program](https://ladoo.net/education/): a $54.99 first year of Ladoo Pro for gurdwara and school Punjabi classes
 

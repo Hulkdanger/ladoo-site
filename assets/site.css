@@ -1286,6 +1286,17 @@ a:hover { color: var(--brick-deep); }
 .phrase-card .letter-glyph { font-size: 1.7rem; line-height: 1.3; }
 .letter-example { margin: 10px 0 0; font-size: 0.92rem; }
 .letter-example .pa { font-family: var(--font-pa); }
+/* Shahmukhi in articles: Nastaliq hangs far below the line, so cards and cells get the height, not the prose */
+.article .pa-arab { font-family: var(--font-pa-arab); line-height: 1; }
+.article td .pa-arab { font-size: 1.2rem; line-height: 2.1; }
+.letter-card-arab .letter-glyph { min-width: 58px; text-align: center; }
+.letter-card-arab .letter-glyph .pa-arab { line-height: 1.8; }
+.letter-card-arab .letter-name .pa-arab { color: inherit; font-size: 1rem; line-height: 2; }
+.letter-example-play { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.letter-example-play .pa-arab { font-size: 1.1rem; line-height: 2; }
+.article .letter-card .letter-tip { font-size: 0.95rem; }
+.article .phrase-card p.letter-glyph { margin: 0 0 10px; font-size: 1.45rem; }
+.chart-img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 
 @media print {
   .site-header, .site-footer, .letter-play, .article-cta, .article-top-ctas, .scroll-progress { display: none !important; }
