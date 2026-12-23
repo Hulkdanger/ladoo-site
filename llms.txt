@@ -68,6 +68,8 @@ There is no public API. Everything Ladoo publishes is on this site and in the ap
 - [Which language apps have Punjabi?](https://ladoo.net/which-apps-have-punjabi/): 24 language apps checked for a Punjabi course: which have one, which have a little, and which have none
 - [Shahmukhi alphabet chart](https://ladoo.net/learn/shahmukhi-alphabet/): all 39 letters of the Shahmukhi alphabet with audio, sounds, example words, joined shapes, and vowel marks
 - [Best apps to practice speaking Punjabi](https://ladoo.net/best-apps-to-speak-punjabi/): six apps for practicing spoken Punjabi compared on speaking exercises, pronunciation feedback, live conversation, and price
+- [How to learn Punjabi in the UK](https://ladoo.net/blog/learn-punjabi-uk/): ways to learn Punjabi in the UK with prices in pounds: gurdwara schools, adult classes, tutors, GCSE and A-level Panjabi, and apps
+- [A daily Punjabi study routine for beginners](https://ladoo.net/blog/daily-punjabi-study-routine/): a 15-minute daily Punjabi routine for beginners, minute by minute, with a 30-day plan, five-minute and thirty-minute versions, and a two-week plan before a wedding
 - [Blog](https://ladoo.net/blog/): guides on both Punjabi scripts and learning Punjabi as a heritage speaker
 - [Education program](https://ladoo.net/education/): a $54.99 first year of Ladoo Pro for gurdwara and school Punjabi classes
 
