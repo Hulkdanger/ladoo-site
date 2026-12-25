@@ -32,11 +32,11 @@
   <main>
     <div class="wrap legal-body">
       <h1>Privacy Policy</h1>
-      <p><strong>Last updated:</strong> November 24, 2026 &nbsp;&middot;&nbsp; <strong>Effective:</strong> June 24, 2026</p>
+      <p><strong>Last updated:</strong> December 25, 2026 &nbsp;&middot;&nbsp; <strong>Effective:</strong> June 24, 2026</p>
 
       <p>Ladoo is an app for learning Punjabi, including a conversational AI tutor ("Bhaji"). This policy explains what information we collect, why we collect it, who we share it with, how long we keep it, and the choices and rights you have.</p>
 
-      <p><strong>The short version.</strong> We collect the information needed to run your account, teach you Punjabi, power the AI tutor, and process subscriptions. To transcribe your speech and generate tutor replies, we send your voice and messages to Google's speech and AI services. We are also testing a second speech service, Sarvam AI, on recordings from Speak exercises. <strong>We do not sell your personal information and we do not show ads.</strong> On iPhone and iPad, if you allow tracking when the App asks, we share your device's advertising identifier and a few app events with TikTok so we can measure which of our TikTok ads bring people to Ladoo. If you say no, your advertising identifier is not shared. You can delete your account and all associated data from within the app at any time.</p>
+      <p><strong>The short version.</strong> We collect the information needed to run your account, teach you Punjabi, power the AI tutor, and process subscriptions. To transcribe your speech and generate tutor replies, we send your voice and messages to Google's speech and AI services. To read Punjabi aloud, newer versions of the App send the text, including the tutor's replies, to ElevenLabs. We are also testing a second speech service, Sarvam AI, on recordings from Speak exercises. <strong>We do not sell your personal information and we do not show ads.</strong> On iPhone and iPad, if you allow tracking when the App asks, we share your device's advertising identifier and a few app events with TikTok so we can measure which of our TikTok ads bring people to Ladoo. If you say no, your advertising identifier is not shared. You can delete your account and all associated data from within the app at any time.</p>
 
       <h2 id="who">1. Who we are</h2>
       <p>Ladoo (the "App") is operated by Ladoo LLC ("we," "us," or "our"). We are the controller responsible for your personal information as described in this policy.</p>
@@ -111,17 +111,18 @@
       </ul>
 
       <h2 id="ai">4. AI tutor &amp; speech processing</h2>
-      <p>The AI tutor and voice features rely on Google's cloud AI and speech services, and on Sarvam AI's speech recognition:</p>
+      <p>The AI tutor and voice features rely on Google's cloud AI and speech services, Sarvam AI's speech recognition, and ElevenLabs' text-to-speech:</p>
       <ul>
         <li><strong>Speech-to-text:</strong> audio you record in lesson Speak exercises is sent to <strong>Google Cloud Speech-to-Text</strong> to convert it into text.</li>
         <li><strong>Tutor responses:</strong> your messages, learning context, and the voice recordings you send to the tutor are sent to <strong>Google's Gemini API</strong> (Google AI / Google Cloud), which transcribes spoken turns and generates the tutor's replies. In live conversation mode, your microphone audio streams to the Gemini Live API directly from your device for the duration of the session.</li>
-        <li><strong>Text-to-speech:</strong> Punjabi text is sent to <strong>Google Cloud Text-to-Speech</strong> to produce spoken audio.</li>
+        <li><strong>Text-to-speech:</strong> Punjabi text, including the tutor's replies to you, is sent through our backend to produce spoken audio. Newer versions of the App use <strong>ElevenLabs</strong>; older versions use <strong>Google Cloud Text-to-Speech</strong>.</li>
         <li><strong>Speech recognition test and Sound pairs:</strong> recordings from Speak exercises, and from Sound pairs practice where available, are sent to <strong>Sarvam AI</strong> to convert them into text (see <a href="#collect">Section 2b</a>).</li>
       </ul>
       <p><strong>Please don't share sensitive personal information in the chat.</strong> Because tutor messages and voice are processed by a third-party AI service to generate responses, avoid sending sensitive details (such as financial information, government identifiers, or health information). Before you first use the AI tutor, we ask for your explicit consent to this processing, and we record the date you consented.</p>
       <p>We use a paid tier of Google's AI service. Under Google's terms for that tier, the messages and audio you send to the AI tutor are not used to train Google's models.</p>
       <p>Sarvam AI is operated by Axonwise Private Limited and processes data in India. Under Sarvam's terms it handles the recordings we send as our processor, and it does not use them to train its models unless we opt in. We have not opted in. Sarvam deletes the recordings according to the data-retention setting we choose for our account.</p>
-      <p>Your use of these features is also subject to Google's and Sarvam AI's privacy terms, linked in the next section.</p>
+      <p>ElevenLabs is operated by Eleven Labs Inc. in the United States. We send it only the text to be spoken. We do not send it your voice recordings, email address, or account identifier. A tutor reply can repeat something you told the tutor, such as your name. ElevenLabs' privacy policy explains how it uses and keeps the text it receives.</p>
+      <p>Your use of these features is also subject to Google's, Sarvam AI's, and ElevenLabs' privacy terms, linked in the next section.</p>
 
       <h2 id="subprocessors">5. Third-party services we use</h2>
       <p>We rely on the following service providers ("subprocessors") to operate the App. Each only receives the information needed for its function, and each is governed by its own privacy policy.</p>
@@ -144,6 +145,12 @@
           <td>Speech recognition for the speech service test and Sound pairs practice</td>
           <td>Voice recordings from Speak exercises and Sound pairs practice, and the words being practiced</td>
           <td><a href="https://www.sarvam.ai/privacy-policy">sarvam.ai/privacy-policy</a></td>
+        </tr>
+        <tr>
+          <td><strong>ElevenLabs</strong> (Eleven Labs Inc., United States)</td>
+          <td>Text-to-Speech in newer versions of the App</td>
+          <td>Punjabi text to be read aloud, including the tutor's replies</td>
+          <td><a href="https://elevenlabs.io/privacy-policy">elevenlabs.io/privacy-policy</a></td>
         </tr>
         <tr>
           <td><strong>Google Sign-In</strong></td>
